@@ -1,0 +1,9 @@
+ARQUITECTURA TECNICA I SERVEIS SL - GITHUB PAGES
+
+1. Descomprimiu aquest ZIP.
+2. Pugeu index.html, style.css i les carpetes assets i equip a l'arrel del repositori GitHub.
+3. Feu Commit changes.
+4. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5. Espereu el desplegament i actualitzeu la pagina.
+
+IMPORTANT: els models Sketchfab s'obren des d'Internet i han de ser publics. Els grafics de Colab inclosos son imatges estatiques, no HTML interactius.
