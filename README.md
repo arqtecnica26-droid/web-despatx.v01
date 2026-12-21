@@ -16,9 +16,8 @@
 - Enllaços als dos notebooks Google Colab.
 
 ## Pendent per al lliurament complet
-- Galeria IA: els tres espais encara són marcadors; afegeix-hi les imatges reals.
 - Gràfics Plotly: els PNG no són interactius. Exporta els gràfics a HTML i afegeix-los a `assets/` amb iframes a `index.html`.
-- Contacte: afegeix només un correu corporatiu públic, si en tens.
+- Contacte: s’ha afegit el correu fictici facilitat per l’usuari, `atsarquitecuratenica@gamil.com`; substitueix-lo per un correu corporatiu real si vols rebre missatges.
 - Verifica que els models Sketchfab siguin públics i els notebooks de Colab accessibles en mode lectura.
 - Afegeix una pàgina per cada altre membre, si n'hi ha.
 
@@ -26,3 +25,15 @@
 - Error 404: comprova que `index.html` és a l'arrel de `main` i revisa **Actions**.
 - Sense estil o imatges: comprova les carpetes `assets/`, `equip/` i el fitxer `style.css`.
 - Sketchfab no carrega: revisa visibilitat pública, connexió i permisos d'incrustació.
+
+## Galeria de projectes
+S’ha afegit una galeria amb les dues imatges facilitades per l’usuari, M3 i M4. Es poden obrir ampliades i inclouen enllaços als models 3D de Sketchfab.
+
+## Fotografies aportades
+Tres fotografies originals afegides a Projectes, sota «Fotografies de l’estat actual». Sense atribució a M3 o M4 fins a confirmar a quin encàrrec pertanyen.
+
+S’han afegit tres fotografies més del mur de pedra a la galeria de l’estat actual. No es fa diagnòstic estructural a partir de les fotografies.
+
+Les fotografies 4, 5 i 6 del mur de pedra estan classificades dins del projecte M3. Les fotografies 1, 2 i 3 continuen a la galeria general.
+
+Les fotografies 1, 2 i 3 de fusta i revestiments corresponen al projecte M4.
