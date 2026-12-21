@@ -1,8 +1,22 @@
-PUBLICAR A GITHUB PAGES
-1. Descomprimeix el ZIP.
-2. Puja index.html, style.css i la carpeta assets a l arrel del repositori (no pugis el ZIP directament).
-3. Fes Commit changes.
-4. Settings > Pages > Deploy from a branch > main > /(root) > Save.
-5. Actualitza amb Ctrl+F5.
+WEB ARQUITECTURA TECNICA I SERVEIS SL
 
-Els models Sketchfab necessiten ser publics. Els grafics de Colab son imatges estatiques.
+1. Descomprimeix el ZIP.
+2. Puja index.html, style.css i les carpetes assets/ i equip/ a l'arrel del repositori GitHub.
+3. A Settings > Pages, selecciona Deploy from a branch, main, /(root) i Save.
+4. Espera que GitHub publiqui la web.
+
+IMPORTANT: s'han incorporat les dues captures aportades dels models M3 i M4. No s'han pogut recuperar les dues imatges originals de rehabilitacio, els models Sketchfab interactius ni els grafics i notebooks. Les dues imatges de rehabilitacio incloses son IL.LUSTRACIONS SVG NOVES, NO les originals. Els espais dels altres elements estan identificats i no es mostren dades inventades.
+
+PER ACTIVAR ELS MODELS I ELS NOTEBOOKS:
+Edita assets/config.js. Posa els identificadors publics dels models Sketchfab (UUID) a sketchfabM3 i sketchfabM4, i els enllacos https dels notebooks a colabM3 i colabM4.
+
+PER ACTIVAR ELS GRAFICS:
+Exporta els grafics interactius com HTML a assets/ i posa les rutes a graficM3 i graficM4 dins assets/config.js.
+
+LES CAPTURES M3 I M4 JA ESTAN INCLOSES A assets/.
+
+No es necessari cap servidor ni instal.lacio. Obre index.html per previsualitzar.
+
+GRAFIC M3: s'ha inclos assets/grafic-m3.png. Es una captura estatica; per a interactivitat cal exportar el grafic Plotly en HTML i configurar graficM3 a assets/config.js.
+
+GRAFIC M4: inclos assets/grafic-m4.png com a imatge estatica. Per fer-lo interactiu cal l'HTML original exportat de Plotly.
