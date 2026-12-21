@@ -4,6 +4,6 @@ window.WEB_CONFIG = {
   sketchfabM4: '',
   colabM3: '',
   colabM4: '',
-  graficM3: '', // exemple: 'assets/grafic-m3.html'
+  graficM3: '', // exemple: 'grafic-m3.html'
   graficM4: ''
 };

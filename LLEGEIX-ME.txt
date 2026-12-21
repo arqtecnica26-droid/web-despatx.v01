@@ -1,22 +1,22 @@
 WEB ARQUITECTURA TECNICA I SERVEIS SL
 
 1. Descomprimeix el ZIP.
-2. Puja index.html, style.css i les carpetes assets/ i equip/ a l'arrel del repositori GitHub.
+2. Puja tots els fitxers a l'arrel del repositori GitHub. Les imatges, `config.js` i `site.js` també han de quedar al costat de `index.html`.
 3. A Settings > Pages, selecciona Deploy from a branch, main, /(root) i Save.
 4. Espera que GitHub publiqui la web.
 
 IMPORTANT: s'han incorporat les dues captures aportades dels models M3 i M4. No s'han pogut recuperar les dues imatges originals de rehabilitacio, els models Sketchfab interactius ni els grafics i notebooks. Les dues imatges de rehabilitacio incloses son IL.LUSTRACIONS SVG NOVES, NO les originals. Els espais dels altres elements estan identificats i no es mostren dades inventades.
 
 PER ACTIVAR ELS MODELS I ELS NOTEBOOKS:
-Edita assets/config.js. Posa els identificadors publics dels models Sketchfab (UUID) a sketchfabM3 i sketchfabM4, i els enllacos https dels notebooks a colabM3 i colabM4.
+Edita config.js. Posa els identificadors publics dels models Sketchfab (UUID) a sketchfabM3 i sketchfabM4, i els enllacos https dels notebooks a colabM3 i colabM4.
 
 PER ACTIVAR ELS GRAFICS:
-Exporta els grafics interactius com HTML a assets/ i posa les rutes a graficM3 i graficM4 dins assets/config.js.
+Exporta els grafics interactius com HTML a l'arrel del repositori i posa les rutes a graficM3 i graficM4 dins config.js.
 
-LES CAPTURES M3 I M4 JA ESTAN INCLOSES A assets/.
+LES CAPTURES M3 I M4 JA ESTAN INCLOSES A L'ARREL DEL REPOSITORI.
 
 No es necessari cap servidor ni instal.lacio. Obre index.html per previsualitzar.
 
-GRAFIC M3: s'ha inclos assets/grafic-m3.png. Es una captura estatica; per a interactivitat cal exportar el grafic Plotly en HTML i configurar graficM3 a assets/config.js.
+GRAFIC M3: s'ha inclos grafic-m3.png. Es una captura estatica; per a interactivitat cal exportar el grafic Plotly en HTML i configurar graficM3 a config.js.
 
-GRAFIC M4: inclos assets/grafic-m4.png com a imatge estatica. Per fer-lo interactiu cal l'HTML original exportat de Plotly.
+GRAFIC M4: inclos grafic-m4.png com a imatge estatica. Per fer-lo interactiu cal l'HTML original exportat de Plotly.
